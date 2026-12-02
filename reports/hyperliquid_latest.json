@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T17:29:13+00:00",
+  "generated_utc": "2026-12-02T00:27:05+00:00",
   "gold_perps_found": [
     {
       "dex": "",
@@ -11,27 +11,27 @@
     }
   ],
   "coin": "PAXG",
-  "perp_bars": 37574,
+  "perp_bars": 37946,
   "analysis": {
-    "overlap_bars": 24469,
+    "overlap_bars": 24793,
     "basis": {
-      "mean_bps": -75.40532779740076,
-      "std_bps": 48.175473389231406,
-      "current_bps": -96.63668826090155,
-      "current_z": -0.44070891202174695,
-      "p5_bps": -151.7566374393855,
-      "p95_bps": -10.457639644063436,
-      "ar1_phi": 0.9976789077598215,
-      "half_life_bars": 298.2830357838516
+      "mean_bps": -75.59744112103634,
+      "std_bps": 47.89139228923295,
+      "current_bps": -80.34040162247291,
+      "current_z": -0.09903576143270525,
+      "p5_bps": -151.68988066269364,
+      "p95_bps": -10.663876170255117,
+      "ar1_phi": 0.9976457399970007,
+      "half_life_bars": 294.075817798005
     },
     "lead_lag": {
-      "-15min": -0.005,
+      "-15min": -0.006,
       "-10min": -0.001,
       "-5min": 0.055,
       "+0min": 0.925,
       "+5min": -0.015,
       "+10min": 0.001,
-      "+15min": -0.006
+      "+15min": -0.008
     },
     "weekend": {
       "n_weekends": 17,
@@ -40,11 +40,11 @@
       "note": ""
     },
     "funding": {
-      "current_hourly": 1.25e-05,
-      "current_apr": 0.10950000000000001,
-      "mean_apr": 0.08419050612765958,
+      "current_hourly": -5.6013e-06,
+      "current_apr": -0.049067388,
+      "mean_apr": 0.08354575940034666,
       "p90_apr": 0.10950000000000001,
-      "cost_50x_per_day_pct_equity": 0.7909579999999999
+      "cost_50x_per_day_pct_equity": 0.21230049999999995
     },
     "taker_cost_50x_round_trip_pct_equity": 4.5
   }
