@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-09T19:29:44+00:00",
+  "generated_utc": "2026-12-10T21:26:02+00:00",
   "demo_data": false,
   "synthetic_series": [
     "REAL10Y"
@@ -25,256 +25,256 @@
     "maintenance_margin": 0.037
   },
   "market": {
-    "last_price": 3747.0,
-    "last_date": "2026-12-09",
-    "return_1m": -0.07026945427100406,
-    "return_1y": -0.11548089626496327,
-    "current_drawdown": -0.29546478850739566,
-    "mu_estimate": 0.12454109411570874
+    "last_price": 3714.300048828125,
+    "last_date": "2026-12-10",
+    "return_1m": -0.07154104516232351,
+    "return_1y": -0.12081334127583476,
+    "current_drawdown": -0.30161324514328436,
+    "mu_estimate": 0.12333005341350933
   },
   "volatility": {
-    "ewma": 0.28941352858665165,
-    "garch": 0.26309140813491655,
-    "har_rv": 0.27061225371617137,
-    "blended_forecast": 0.2746852914262781,
-    "garch_persistence": 0.9884035697815072,
-    "long_run": 0.1802977596829477,
+    "ewma": 0.29059678302663977,
+    "garch": 0.251027750984819,
+    "har_rv": 0.28530386216656434,
+    "blended_forecast": 0.27421678173150976,
+    "garch_persistence": 0.9793368367254122,
+    "long_run": 0.19791542909648815,
     "har_source": "intraday_rv",
     "rv_splice_date": "2025-01-02",
     "weights": {
-      "ewma": 0.362,
-      "garch": 0.363,
-      "har": 0.275
+      "ewma": 0.36,
+      "garch": 0.379,
+      "har": 0.261
     },
     "weight_method": "oos_qlike",
-    "ci_low": 0.12907030324105645,
-    "ci_high": 0.2892592108643069
+    "ci_low": 0.13148811148789843,
+    "ci_high": 0.28733950767359717
   },
   "regime": {
     "hmm_state": "normal",
-    "hmm_expected_duration_days": 4.925541398465382,
+    "hmm_expected_duration_days": 4.47717061740471,
     "hmm_state_vols_annual": [
-      0.07766643506616867,
-      0.17860023204280456,
-      0.3512067078485844
+      0.07718899843623157,
+      0.17958672033814985,
+      0.3494050161205207
     ],
     "macro_label": "hostile",
-    "macro_score": -0.23927183629776513,
+    "macro_score": -0.21767359398406505,
     "macro_components": {
-      "real_yield_trend": -0.6986668904622396,
-      "dollar_trend": -0.6709393873411351,
-      "risk_aversion": 0.6517907689100793
+      "real_yield_trend": -0.5893332163492838,
+      "dollar_trend": -0.7505010542714213,
+      "risk_aversion": 0.68681348866851
     }
   },
   "signal": {
-    "score": -0.6598535608667659,
+    "score": -0.6244393293037405,
     "direction": "short",
     "components": {
-      "mom_3m": -0.9290427502348348,
-      "mom_6m": -0.799747632009201,
-      "mom_12m": -0.8554292931400624,
+      "mom_3m": -0.8951125855604621,
+      "mom_6m": -0.6826082352672119,
+      "mom_12m": -0.7999202166419523,
       "trend_50_200": -1.0,
-      "mean_reversion": 0.15372582733074674,
-      "macro_regime": -0.23927183629776513,
-      "cross_asset": -0.34821400155727306
+      "mean_reversion": 0.22786560509006365,
+      "macro_regime": -0.21767359398406505,
+      "cross_asset": -0.3927529256648593
     }
   },
   "cross_asset": {
-    "confirmation_score": -0.34821400155727306,
+    "confirmation_score": -0.3927529256648593,
     "components": {
-      "silver_momentum": -0.9895953656852582,
+      "silver_momentum": -0.9817078398787199,
       "gold_silver_ratio": -0.5,
-      "miners_leadership": 0.8491504863734878,
-      "dollar_headwind": -0.7524111269173219
+      "miners_leadership": 0.6875762211417817,
+      "dollar_headwind": -0.776880083922499
     },
     "correlations": [
       {
         "asset": "XAGUSD",
-        "corr_63d": 0.895249789689388,
-        "corr_252d": 0.8274195366018762,
-        "beta_vs_gold_252d": 1.9705074391087611
+        "corr_63d": 0.9028332342459826,
+        "corr_252d": 0.8293572951552359,
+        "beta_vs_gold_252d": 1.9710797946703957
       },
       {
         "asset": "GDX",
-        "corr_63d": 0.831356915710192,
-        "corr_252d": 0.8011910866742142,
-        "beta_vs_gold_252d": 1.4315763638703967
+        "corr_63d": 0.8309501280425506,
+        "corr_252d": 0.8014924215910519,
+        "beta_vs_gold_252d": 1.442037376705374
       },
       {
         "asset": "DXY",
-        "corr_63d": -0.09012783339763794,
-        "corr_252d": -0.3482997976301415,
-        "beta_vs_gold_252d": -0.062335293412952276
+        "corr_63d": -0.13366712876634698,
+        "corr_252d": -0.3541095796002603,
+        "beta_vs_gold_252d": -0.06420440296866371
       },
       {
         "asset": "SPX",
-        "corr_63d": 0.5182788426576161,
-        "corr_252d": 0.357895900389756,
-        "beta_vs_gold_252d": 0.18453195993898658
+        "corr_63d": 0.5338297892926401,
+        "corr_252d": 0.363600138378915,
+        "beta_vs_gold_252d": 0.19033484939304524
       },
       {
         "asset": "WTI",
-        "corr_63d": -0.3853237208413908,
-        "corr_252d": -0.18092817429590002,
-        "beta_vs_gold_252d": -0.3568351698011389
+        "corr_63d": -0.37642751327475105,
+        "corr_252d": -0.17920615339942064,
+        "beta_vs_gold_252d": -0.3527237251055817
       },
       {
         "asset": "BTC",
-        "corr_63d": 0.0988210613287217,
-        "corr_252d": 0.19249581400356108,
-        "beta_vs_gold_252d": 0.29523186072721724
+        "corr_63d": 0.1556904888403475,
+        "corr_252d": 0.2053286737058584,
+        "beta_vs_gold_252d": 0.31836647822959185
       }
     ],
-    "gold_silver_ratio_z": 2.1826832152149964,
-    "miners_relative_mom_6m": 0.18796491560054585,
+    "gold_silver_ratio_z": 2.3523812693445993,
+    "miners_relative_mom_6m": 0.12650160435286584,
     "lead_lag_real_yield": {
-      "0": -0.14252002170844502,
-      "1": 0.015186379916564643,
-      "2": -0.015949225890921022,
-      "5": 0.020379252004217623,
-      "10": -0.030614105637471006
+      "0": -0.14356520528854985,
+      "1": 0.019115544679167044,
+      "2": -0.016749734302461294,
+      "5": 0.020784730432911656,
+      "10": -0.02754802864093574
     }
   },
   "leverage_advice": {
     "recommended": 0.0,
     "direction": "short",
-    "full_kelly": 1.0877257302293792,
-    "expected_log_growth": 0.04247000217437744,
+    "full_kelly": 1.0762712879331833,
+    "expected_log_growth": 0.04240000247955322,
     "caps": {
-      "fractional_kelly": 0.5438628651146896,
-      "vol_target": 0.5460794759746282,
+      "fractional_kelly": 0.5381356439665916,
+      "vol_target": 0.5470124733170689,
       "instrument_max": 20.0,
       "global_max": 3.0,
       "drawdown_multiplier": 0.0,
-      "signal_conviction": 0.6598535608667659
+      "signal_conviction": 0.6244393293037405
     },
     "note": ""
   },
   "leverage_frontier": [
     {
       "leverage": 0.0,
-      "expected_log_growth": 0.04247000217437744,
+      "expected_log_growth": 0.04240000247955322,
       "annual_vol": 0.0
     },
     {
       "leverage": 0.25,
-      "expected_log_growth": 0.06062989986827466,
-      "annual_vol": 0.06867132285656953
+      "expected_log_growth": 0.060282676357317676,
+      "annual_vol": 0.06855419543287744
     },
     {
       "leverage": 0.5,
-      "expected_log_growth": 0.07407404697930069,
-      "annual_vol": 0.13734264571313906
+      "expected_log_growth": 0.07346567252363297,
+      "annual_vol": 0.13710839086575488
     },
     {
       "leverage": 0.75,
-      "expected_log_growth": 0.08280244350745548,
-      "annual_vol": 0.2060139685697086
+      "expected_log_growth": 0.08194899097849911,
+      "annual_vol": 0.20566258629863232
     },
     {
       "leverage": 1.0,
-      "expected_log_growth": 0.08681508945273907,
-      "annual_vol": 0.2746852914262781
+      "expected_log_growth": 0.0857326317219161,
+      "annual_vol": 0.27421678173150976
     },
     {
       "leverage": 1.25,
-      "expected_log_growth": 0.08548698481515146,
-      "annual_vol": 0.34335661428284764
+      "expected_log_growth": 0.08419159475388395,
+      "annual_vol": 0.3427709771643872
     },
     {
       "leverage": 1.5,
-      "expected_log_growth": 0.07944312959469264,
-      "annual_vol": 0.4120279371394172
+      "expected_log_growth": 0.07795088007440261,
+      "annual_vol": 0.41132517259726464
     },
     {
       "leverage": 1.75,
-      "expected_log_growth": 0.0686835237913626,
-      "annual_vol": 0.4806992599959867
+      "expected_log_growth": 0.06701048768347215,
+      "annual_vol": 0.4798793680301421
     },
     {
       "leverage": 2.0,
-      "expected_log_growth": 0.05320816740516135,
-      "annual_vol": 0.5493705828525562
+      "expected_log_growth": 0.05137041758109251,
+      "annual_vol": 0.5484335634630195
     },
     {
       "leverage": 2.25,
-      "expected_log_growth": 0.03301706043608893,
-      "annual_vol": 0.6180419057091258
+      "expected_log_growth": 0.031030669767263735,
+      "annual_vol": 0.616987758895897
     },
     {
       "leverage": 2.5,
-      "expected_log_growth": 0.00811020288414524,
-      "annual_vol": 0.6867132285656953
+      "expected_log_growth": 0.005991244241985799,
+      "annual_vol": 0.6855419543287744
     },
     {
       "leverage": 2.75,
-      "expected_log_growth": -0.02151240525066961,
-      "annual_vol": 0.7553845514222648
+      "expected_log_growth": -0.0237478589947413,
+      "annual_vol": 0.7540961497616518
     },
     {
       "leverage": 3.0,
-      "expected_log_growth": -0.0558507639683557,
-      "annual_vol": 0.8240558742788344
+      "expected_log_growth": -0.05818663994291756,
+      "annual_vol": 0.8226503451945293
     },
     {
       "leverage": 3.25,
-      "expected_log_growth": -0.09490487326891295,
-      "annual_vol": 0.8927271971354039
+      "expected_log_growth": -0.09732509860254296,
+      "annual_vol": 0.8912045406274067
     },
     {
       "leverage": 3.5,
-      "expected_log_growth": -0.13867473315234147,
-      "annual_vol": 0.9613985199919735
+      "expected_log_growth": -0.1411632349736175,
+      "annual_vol": 0.9597587360602842
     },
     {
       "leverage": 3.75,
-      "expected_log_growth": -0.1871603436186412,
-      "annual_vol": 1.0300698428485429
+      "expected_log_growth": -0.1897010490561412,
+      "annual_vol": 1.0283129314931616
     },
     {
       "leverage": 4.0,
-      "expected_log_growth": -0.2403617046678121,
-      "annual_vol": 1.0987411657051125
+      "expected_log_growth": -0.24293854085011407,
+      "annual_vol": 1.096867126926039
     },
     {
       "leverage": 4.25,
-      "expected_log_growth": -0.2982788162998542,
-      "annual_vol": 1.1674124885616821
+      "expected_log_growth": -0.3008757103555361,
+      "annual_vol": 1.1654213223589165
     },
     {
       "leverage": 4.5,
-      "expected_log_growth": -0.36091167851476746,
-      "annual_vol": 1.2360838114182515
+      "expected_log_growth": -0.36351255757240725,
+      "annual_vol": 1.233975517791794
     },
     {
       "leverage": 4.75,
-      "expected_log_growth": -0.42826029131255217,
-      "annual_vol": 1.3047551342748211
+      "expected_log_growth": -0.4308490825007276,
+      "annual_vol": 1.3025297132246714
     },
     {
       "leverage": 5.0,
-      "expected_log_growth": -0.5003246546932079,
-      "annual_vol": 1.3734264571313906
+      "expected_log_growth": -0.502885285140497,
+      "annual_vol": 1.3710839086575488
     },
     {
       "leverage": 5.25,
-      "expected_log_growth": -0.5771047686567348,
-      "annual_vol": 1.4420977799879602
+      "expected_log_growth": -0.5796211654917157,
+      "annual_vol": 1.4396381040904263
     },
     {
       "leverage": 5.5,
-      "expected_log_growth": -0.6586006332031329,
-      "annual_vol": 1.5107691028445296
+      "expected_log_growth": -0.6610567235543834,
+      "annual_vol": 1.5081922995233037
     },
     {
       "leverage": 5.75,
-      "expected_log_growth": -0.7448122483324022,
-      "annual_vol": 1.5794404257010992
+      "expected_log_growth": -0.7471919593285006,
+      "annual_vol": 1.5767464949561811
     },
     {
       "leverage": 6.0,
-      "expected_log_growth": -0.8357396140445429,
-      "annual_vol": 1.6481117485576688
+      "expected_log_growth": -0.8380268728140665,
+      "annual_vol": 1.6453006903890586
     }
   ],
   "monte_carlo": {
@@ -282,99 +282,99 @@
     "horizon_days": 252,
     "paths": 2000,
     "terminal_wealth_pctiles": {
-      "5": 0.9983657350808695,
-      "25": 1.0000604213559467,
-      "50": 1.001208154042157,
-      "75": 1.002337524811471,
-      "95": 1.0038813909336424
+      "5": 0.9984089505980388,
+      "25": 1.0000539566942215,
+      "50": 1.0012158273090184,
+      "75": 1.0023193344861776,
+      "95": 1.0038754526168843
     },
-    "prob_loss": 0.2375,
+    "prob_loss": 0.2415,
     "prob_dd_25": 0.0,
     "prob_dd_50": 0.0,
     "prob_ruin": 0.0,
-    "expected_max_drawdown": -0.0015921406406945854,
-    "median_log_growth": 0.0012074248113517832
+    "expected_max_drawdown": -0.0015924955126927617,
+    "median_log_growth": 0.001215088789543178
   },
   "leverage_sweep": [
     {
       "leverage": 0.5,
-      "median_terminal": 1.0576444510158076,
-      "p5_terminal": 0.9166972950630667,
-      "median_log_growth": 0.056044219315070955,
-      "prob_loss": 0.2555,
+      "median_terminal": 1.0584926829996586,
+      "p5_terminal": 0.9188460158492585,
+      "median_log_growth": 0.05684589895638099,
+      "prob_loss": 0.253,
       "prob_dd_50": 0.0,
       "prob_ruin": 0.0,
-      "expected_max_dd": -0.07722449249973236
+      "expected_max_dd": -0.07722718655337815
     },
     {
       "leverage": 1.0,
-      "median_terminal": 1.110223913780612,
-      "p5_terminal": 0.8329976852707528,
-      "median_log_growth": 0.10456171910734444,
-      "prob_loss": 0.275,
+      "median_terminal": 1.1116926056750986,
+      "p5_terminal": 0.8372129317685038,
+      "median_log_growth": 0.1058837238681252,
+      "prob_loss": 0.268,
       "prob_dd_50": 0.0,
       "prob_ruin": 0.0,
-      "expected_max_dd": -0.1497147996687864
+      "expected_max_dd": -0.14969728928350134
     },
     {
       "leverage": 1.5,
-      "median_terminal": 1.1311781819208335,
-      "p5_terminal": 0.732163844484741,
-      "median_log_growth": 0.12325972842185987,
-      "prob_loss": 0.322,
-      "prob_dd_50": 0.0035,
+      "median_terminal": 1.1319828258158067,
+      "p5_terminal": 0.7398347947856205,
+      "median_log_growth": 0.12397080812509538,
+      "prob_loss": 0.325,
+      "prob_dd_50": 0.0045,
       "prob_ruin": 0.0,
-      "expected_max_dd": -0.22270408975039205
+      "expected_max_dd": -0.22259224001670236
     },
     {
       "leverage": 2.0,
-      "median_terminal": 1.1440385653776852,
-      "p5_terminal": 0.6378110127808215,
-      "median_log_growth": 0.13456460338388343,
-      "prob_loss": 0.345,
-      "prob_dd_50": 0.041,
+      "median_terminal": 1.1432412291240586,
+      "p5_terminal": 0.64558425932838,
+      "median_log_growth": 0.13386741164735824,
+      "prob_loss": 0.3555,
+      "prob_dd_50": 0.0415,
       "prob_ruin": 0.0,
-      "expected_max_dd": -0.2906414183513
+      "expected_max_dd": -0.290483008338681
     },
     {
       "leverage": 2.5,
-      "median_terminal": 1.1446389331215485,
-      "p5_terminal": 0.5476423413343534,
-      "median_log_growth": 0.13508924502345726,
-      "prob_loss": 0.372,
-      "prob_dd_50": 0.132,
+      "median_terminal": 1.1465165379912134,
+      "p5_terminal": 0.5580424568988005,
+      "median_log_growth": 0.13672824797516467,
+      "prob_loss": 0.3795,
+      "prob_dd_50": 0.131,
       "prob_ruin": 0.0,
-      "expected_max_dd": -0.35368355151178704
+      "expected_max_dd": -0.35353557204817343
     },
     {
       "leverage": 3.0,
-      "median_terminal": 1.139748760978704,
-      "p5_terminal": 0.4684864008513523,
-      "median_log_growth": 0.13080785301163797,
-      "prob_loss": 0.396,
-      "prob_dd_50": 0.2625,
+      "median_terminal": 1.1416245065858184,
+      "p5_terminal": 0.4773868371592761,
+      "median_log_growth": 0.13245225382623438,
+      "prob_loss": 0.402,
+      "prob_dd_50": 0.26,
       "prob_ruin": 0.0,
-      "expected_max_dd": -0.4120742465839846
+      "expected_max_dd": -0.41194437279034724
     },
     {
       "leverage": 4.0,
-      "median_terminal": 1.098611504279316,
-      "p5_terminal": 0.3293553762533062,
-      "median_log_growth": 0.09404711363499527,
-      "prob_loss": 0.4435,
-      "prob_dd_50": 0.5105,
+      "median_terminal": 1.0996233806432278,
+      "p5_terminal": 0.3338595757770368,
+      "median_log_growth": 0.09496773994505915,
+      "prob_loss": 0.443,
+      "prob_dd_50": 0.5145,
       "prob_ruin": 0.001,
-      "expected_max_dd": -0.5157979907675982
+      "expected_max_dd": -0.5156908988448805
     },
     {
       "leverage": 5.0,
-      "median_terminal": 1.0301742323988945,
-      "p5_terminal": 0.22153836409170816,
-      "median_log_growth": 0.029727945604828786,
-      "prob_loss": 0.4855,
-      "prob_dd_50": 0.7305,
-      "prob_ruin": 0.006,
-      "expected_max_dd": -0.6036753522413173
+      "median_terminal": 1.0275877219364251,
+      "p5_terminal": 0.2235374687355033,
+      "median_log_growth": 0.027214037891459885,
+      "prob_loss": 0.4865,
+      "prob_dd_50": 0.719,
+      "prob_ruin": 0.0075,
+      "expected_max_dd": -0.6035714182822631
     }
   ],
   "stress": {
@@ -546,44 +546,44 @@
   "strategy_backtest": {
     "strategy": {
       "days": 2520,
-      "cagr": 0.07542653854236803,
-      "ann_vol": 0.09593865839167917,
-      "sharpe": 0.3634694700644071,
-      "sortino": 0.42544190465006526,
-      "calmar": 0.2818535564882844,
-      "max_drawdown": -0.2676089650318222,
-      "ulcer_index": 0.11031156042915778,
-      "var_95_daily": -0.009284448409171368,
-      "cvar_95_daily": -0.015183037243959354,
-      "skew": -0.7151489037901699,
-      "excess_kurtosis": 6.853075176237857,
-      "worst_day": -0.05353644205610762,
-      "best_day": 0.026569579516218585,
-      "final_multiple": 2.0692239409466304
+      "cagr": 0.07702528267822606,
+      "ann_vol": 0.09615235315706396,
+      "sharpe": 0.3790563591831723,
+      "sortino": 0.4442688785346397,
+      "calmar": 0.3141406561708508,
+      "max_drawdown": -0.24519361364144643,
+      "ulcer_index": 0.10230970483595253,
+      "var_95_daily": -0.009335823978043436,
+      "cvar_95_daily": -0.015174762728240416,
+      "skew": -0.7078655158445886,
+      "excess_kurtosis": 6.877812034530805,
+      "worst_day": -0.05417306418633984,
+      "best_day": 0.027910178052699207,
+      "final_multiple": 2.100191917723192
     },
     "buy_and_hold": {
       "days": 2519,
-      "cagr": 0.12300290576416928,
-      "ann_vol": 0.1724152901744787,
-      "sharpe": 0.5131872493897492,
-      "sortino": 0.659757920849893,
-      "calmar": 0.3628278657815618,
-      "max_drawdown": -0.3390117390769054,
-      "ulcer_index": 0.09181825511342387,
-      "var_95_daily": -0.016794080214032735,
-      "cvar_95_daily": -0.02604656255620515,
-      "skew": -0.5551654283360155,
-      "excess_kurtosis": 7.176382904622685,
+      "cagr": 0.1221237286706438,
+      "ann_vol": 0.1725209587609858,
+      "sharpe": 0.5088442517311607,
+      "sortino": 0.6536569434101988,
+      "calmar": 0.36023451283183966,
+      "max_drawdown": -0.3390117390769055,
+      "ulcer_index": 0.09200173316497431,
+      "var_95_daily": -0.01680859616689325,
+      "cvar_95_daily": -0.02609585039423087,
+      "skew": -0.5565426597293839,
+      "excess_kurtosis": 7.158581801537968,
       "worst_day": -0.10779554287274529,
       "best_day": 0.06069722228781482,
-      "final_multiple": 3.188664860733776
+      "final_multiple": 3.1637990194447334
     },
     "liquidations": [],
     "costs": {
-      "financing": 0.0008406886026053911,
-      "transaction": 0.039420755653433184,
+      "financing": 0.0008249253629304353,
+      "transaction": 0.0392555827927115,
       "fees": 0.0,
-      "roll": 0.012436662320779033
+      "roll": 0.01248891641053435
     }
   }
 }
