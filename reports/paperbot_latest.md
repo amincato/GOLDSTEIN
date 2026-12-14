@@ -1,29 +1,27 @@
 # GOLDSTEIN — Paper Bot (Hyperliquid perps, virtual capital)
-_Run 2026-12-11T22:28:29+00:00 · equity **$15,560.85** (+55.61% since inception) · gross leverage 1.02x · active_
+_Run 2026-12-14T23:31:41+00:00 · equity **$16,043.57** (+60.44% since inception) · gross leverage 1.12x · active_
 
 | Coin | Weight |
 |---|---|
-| BTC | -11.1% |
-| ETH | -10.6% |
-| HYPE | -11.1% |
-| ZEC | -13.4% |
-| SOL | -14.8% |
-| XRP | -8.5% |
-| PAXG | -32.2% |
+| BTC | -19.3% |
+| ETH | -19.6% |
+| ZEC | -13.6% |
+| SOL | -6.5% |
+| NEAR | -15.8% |
+| PAXG | -36.9% |
 
 Actions this run:
-- funding BTC: +0.99$ (25h)
-- funding ETH: +0.40$ (25h)
-- funding HYPE: +0.65$ (25h)
-- funding ZEC: +0.36$ (25h)
-- funding SOL: +0.42$ (25h)
-- funding PAXG: +1.91$ (25h)
-- open BTC -11.06% (-1,722$ @ 46764)
-- open ETH -10.64% (-1,655$ @ 1444.4)
-- open HYPE -11.06% (-1,721$ @ 59.9382)
-- open ZEC -13.40% (-2,085$ @ 719.78)
-- open SOL -14.75% (-2,296$ @ 57.073)
-- open XRP -8.55% (-1,330$ @ 0.77333)
-- open PAXG -32.19% (-5,009$ @ 3706.66)
+- funding BTC: +1.53$ (73h)
+- funding ETH: +0.66$ (73h)
+- funding HYPE: +1.50$ (73h)
+- funding ZEC: +0.43$ (73h)
+- funding SOL: -1.07$ (73h)
+- funding PAXG: +2.00$ (73h)
+- open BTC -19.27% (-3,091$ @ 45619)
+- open ETH -19.59% (-3,143$ @ 1382.9)
+- open ZEC -13.64% (-2,189$ @ 629.8)
+- open SOL -6.47% (-1,038$ @ 55.549)
+- open NEAR -15.83% (-2,540$ @ 2.2894)
+- open PAXG -36.87% (-5,915$ @ 3638.9)
 
 > Virtual capital. Momentum + funding-carry, vol-targeted, gross ≤ 2.0x, kill switch at 60%. No orders are sent anywhere. Track record accumulates in `reports/paperbot_history.csv`.
