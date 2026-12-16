@@ -1,121 +1,121 @@
 {
-  "generated_utc": "2026-12-14T23:31:36+00:00",
+  "generated_utc": "2026-12-16T01:37:00+00:00",
   "data_source": "cache",
   "demo_data": false,
   "interval": "5m",
   "contract": "MGC",
   "sample": {
     "start": "2025-01-01 23:00:00+00:00",
-    "end": "2026-12-14 23:21:26+00:00",
-    "bars": 135799,
-    "days": 533
+    "end": "2026-12-16 01:26:39+00:00",
+    "bars": 136101,
+    "days": 535
   },
   "session_stats": [
     {
       "session": "asia",
-      "bars": 41859,
+      "bars": 41962,
       "ann_vol": 0.233,
-      "avg_range_ticks": 45.199,
-      "avg_volume": 807.412,
-      "avg_abs_move_ticks": 22.094
+      "avg_range_ticks": 45.21,
+      "avg_volume": 806.011,
+      "avg_abs_move_ticks": 22.104
     },
     {
       "session": "london",
-      "bars": 29922,
+      "bars": 29982,
       "ann_vol": 0.204,
-      "avg_range_ticks": 41.695,
-      "avg_volume": 835.365,
-      "avg_abs_move_ticks": 20.047
+      "avg_range_ticks": 41.68,
+      "avg_volume": 834.205,
+      "avg_abs_move_ticks": 20.04
     },
     {
       "session": "overlap",
-      "bars": 23939,
+      "bars": 23987,
       "ann_vol": 0.298,
-      "avg_range_ticks": 64.584,
-      "avg_volume": 1605.598,
-      "avg_abs_move_ticks": 30.875
+      "avg_range_ticks": 64.58,
+      "avg_volume": 1603.72,
+      "avg_abs_move_ticks": 30.876
     },
     {
       "session": "ny",
-      "bars": 29643,
+      "bars": 29703,
       "ann_vol": 0.213,
-      "avg_range_ticks": 41.306,
-      "avg_volume": 991.699,
-      "avg_abs_move_ticks": 19.707
+      "avg_range_ticks": 41.308,
+      "avg_volume": 990.553,
+      "avg_abs_move_ticks": 19.71
     },
     {
       "session": "late",
-      "bars": 10436,
+      "bars": 10467,
       "ann_vol": 0.215,
-      "avg_range_ticks": 36.166,
-      "avg_volume": 411.013,
-      "avg_abs_move_ticks": 18.009
+      "avg_range_ticks": 36.168,
+      "avg_volume": 410.38,
+      "avg_abs_move_ticks": 18.015
     }
   ],
   "walk_forward": {
     "orb": {
       "status": "ok",
       "best_params": {
-        "stop_atr": 1.0,
+        "stop_atr": 1.3,
         "target_atr": 2.0
       },
       "in_sample": {
-        "n_trades": 1413,
-        "trades_per_day": 4.415625,
-        "win_rate": 0.3489030431705591,
-        "profit_factor": 0.9080785162645706,
-        "expectancy_ticks": -0.667387311524855,
-        "expectancy_r": -0.06668624456644195,
-        "avg_win_ticks": 96.76298814695289,
-        "avg_loss_ticks": -52.877360247426545,
-        "total_pnl": -9831.918935990043,
-        "return_on_capital": -0.3932767574396017,
-        "daily_sharpe_ann": -1.5861626852333237,
-        "max_drawdown": -0.585941014784743,
-        "max_consecutive_losses": 14,
+        "n_trades": 1372,
+        "trades_per_day": 4.260869565217392,
+        "win_rate": 0.4008746355685131,
+        "profit_factor": 0.9007123609276905,
+        "expectancy_ticks": -1.6211867869338057,
+        "expectancy_r": -0.06960408536626246,
+        "avg_win_ticks": 97.33519970337099,
+        "avg_loss_ticks": -67.83288091061708,
+        "total_pnl": -8953.248744705525,
+        "return_on_capital": -0.358129949788221,
+        "daily_sharpe_ann": -1.680967442476229,
+        "max_drawdown": -0.4869635032663461,
+        "max_consecutive_losses": 11,
         "exit_mix": {
-          "stop": 0.643,
-          "target": 0.323,
-          "eod": 0.035
+          "stop": 0.576,
+          "target": 0.362,
+          "eod": 0.063
         },
         "by_session": {
           "ny": {
-            "count": 2,
-            "mean": -59.28
+            "count": 4,
+            "mean": -1.41
           },
           "overlap": {
-            "count": 1411,
-            "mean": -0.58
+            "count": 1368,
+            "mean": -1.62
           }
         }
       },
       "out_of_sample": {
-        "n_trades": 777,
-        "trades_per_day": 3.647887323943662,
-        "win_rate": 0.3487773487773488,
-        "profit_factor": 0.9184384331541178,
-        "expectancy_ticks": -6.080655279309099,
-        "expectancy_r": -0.050594512805936895,
-        "avg_win_ticks": 122.31815984769382,
-        "avg_loss_ticks": -74.8476096259846,
-        "total_pnl": -4063.5303322120217,
-        "return_on_capital": -0.16254121328848087,
-        "daily_sharpe_ann": -1.4225924748885825,
-        "max_drawdown": -0.2178375616346292,
-        "max_consecutive_losses": 8,
+        "n_trades": 738,
+        "trades_per_day": 3.464788732394366,
+        "win_rate": 0.4065040650406504,
+        "profit_factor": 0.90018052366206,
+        "expectancy_ticks": -6.933289013699678,
+        "expectancy_r": -0.04445580155725302,
+        "avg_win_ticks": 119.91631329398393,
+        "avg_loss_ticks": -93.81657826553781,
+        "total_pnl": -4485.745507789498,
+        "return_on_capital": -0.17942982031157995,
+        "daily_sharpe_ann": -1.7619262312577946,
+        "max_drawdown": -0.2239830744081458,
+        "max_consecutive_losses": 9,
         "exit_mix": {
-          "stop": 0.637,
-          "target": 0.304,
-          "eod": 0.059
+          "stop": 0.562,
+          "target": 0.347,
+          "eod": 0.091
         },
         "by_session": {
           "ny": {
-            "count": 5,
-            "mean": 70.37
+            "count": 6,
+            "mean": 31.96
           },
           "overlap": {
-            "count": 772,
-            "mean": -6.58
+            "count": 732,
+            "mean": -7.25
           }
         }
       }
@@ -128,22 +128,22 @@
         "target_atr": 1.2
       },
       "in_sample": {
-        "n_trades": 1719,
-        "trades_per_day": 5.371875,
-        "win_rate": 0.5462478184991274,
-        "profit_factor": 0.8601256363700992,
-        "expectancy_ticks": -2.5465622403583135,
-        "expectancy_r": -0.07050990762773927,
-        "avg_win_ticks": 50.72231807132874,
-        "avg_loss_ticks": -66.6740989232739,
-        "total_pnl": -12240.92521552611,
-        "return_on_capital": -0.48963700862104437,
-        "daily_sharpe_ann": -2.387627422077465,
+        "n_trades": 1728,
+        "trades_per_day": 5.366459627329193,
+        "win_rate": 0.5445601851851852,
+        "profit_factor": 0.8504198616693684,
+        "expectancy_ticks": -3.132895219463111,
+        "expectancy_r": -0.07338310515529803,
+        "avg_win_ticks": 50.83996650968415,
+        "avg_loss_ticks": -67.66715555888827,
+        "total_pnl": -13277.027663582423,
+        "return_on_capital": -0.5310811065432969,
+        "daily_sharpe_ann": -2.5519801074115582,
         "max_drawdown": -0.5641544154540619,
         "max_consecutive_losses": 6,
         "exit_mix": {
-          "target": 0.521,
-          "stop": 0.418,
+          "target": 0.52,
+          "stop": 0.42,
           "eod": 0.061
         },
         "by_session": {
@@ -156,37 +156,37 @@
             "mean": 4.71
           },
           "london": {
-            "count": 969,
-            "mean": -1.37
+            "count": 972,
+            "mean": -1.55
           },
           "ny": {
-            "count": 119,
-            "mean": 1.57
+            "count": 122,
+            "mean": -3.32
           },
           "overlap": {
-            "count": 628,
-            "mean": -5.23
+            "count": 631,
+            "mean": -5.63
           }
         }
       },
       "out_of_sample": {
-        "n_trades": 963,
-        "trades_per_day": 4.52112676056338,
-        "win_rate": 0.5171339563862928,
-        "profit_factor": 0.7869418417775177,
-        "expectancy_ticks": -8.650301782363,
-        "expectancy_r": -0.10453401419301306,
-        "avg_win_ticks": 64.17772211063584,
-        "avg_loss_ticks": -86.64676608067148,
-        "total_pnl": -10027.926244562883,
-        "return_on_capital": -0.40111704978251533,
-        "daily_sharpe_ann": -4.077011474568456,
-        "max_drawdown": -0.40537033535756906,
+        "n_trades": 960,
+        "trades_per_day": 4.507042253521127,
+        "win_rate": 0.5197916666666667,
+        "profit_factor": 0.8030766757625732,
+        "expectancy_ticks": -7.654850919459894,
+        "expectancy_r": -0.09999175204380938,
+        "avg_win_ticks": 63.91107607897356,
+        "avg_loss_ticks": -85.11992157503107,
+        "total_pnl": -9084.115246191348,
+        "return_on_capital": -0.3633646098476539,
+        "daily_sharpe_ann": -3.8097664365503046,
+        "max_drawdown": -0.3928692975204531,
         "max_consecutive_losses": 10,
         "exit_mix": {
-          "target": 0.498,
-          "stop": 0.461,
-          "eod": 0.04
+          "target": 0.501,
+          "stop": 0.458,
+          "eod": 0.041
         },
         "by_session": {
           "asia": {
@@ -194,16 +194,16 @@
             "mean": 34.81
           },
           "london": {
-            "count": 504,
-            "mean": -4.46
+            "count": 503,
+            "mean": -4.16
           },
           "ny": {
-            "count": 63,
-            "mean": -8.82
+            "count": 60,
+            "mean": 0.61
           },
           "overlap": {
-            "count": 395,
-            "mean": -14.08
+            "count": 396,
+            "mean": -13.45
           }
         }
       }
@@ -216,22 +216,22 @@
         "target_atr": 2.0
       },
       "in_sample": {
-        "n_trades": 1069,
-        "trades_per_day": 3.340625,
-        "win_rate": 0.36202057998129095,
-        "profit_factor": 0.9506160467468766,
-        "expectancy_ticks": -1.1394749220771718,
-        "expectancy_r": -0.03377379825741065,
+        "n_trades": 1072,
+        "trades_per_day": 3.329192546583851,
+        "win_rate": 0.36100746268656714,
+        "profit_factor": 0.9473920856653717,
+        "expectancy_ticks": -1.38707719300559,
+        "expectancy_r": -0.036599648781785545,
         "avg_win_ticks": 85.04420076810386,
-        "avg_loss_ticks": -50.04428796034707,
-        "total_pnl": -3901.509964161878,
-        "return_on_capital": -0.15606039856647513,
-        "daily_sharpe_ann": -0.6954952249501138,
+        "avg_loss_ticks": -50.21759481482948,
+        "total_pnl": -4170.358023363375,
+        "return_on_capital": -0.166814320934535,
+        "daily_sharpe_ann": -0.7412711376375449,
         "max_drawdown": -0.3103882581671419,
         "max_consecutive_losses": 18,
         "exit_mix": {
-          "stop": 0.632,
-          "target": 0.34,
+          "stop": 0.633,
+          "target": 0.339,
           "eod": 0.028
         },
         "by_session": {
@@ -248,28 +248,28 @@
             "mean": 1.41
           },
           "overlap": {
-            "count": 802,
-            "mean": 0.02
+            "count": 805,
+            "mean": -0.32
           }
         }
       },
       "out_of_sample": {
-        "n_trades": 820,
-        "trades_per_day": 3.8497652582159625,
-        "win_rate": 0.33170731707317075,
-        "profit_factor": 0.8711839009677187,
-        "expectancy_ticks": -5.924174270761649,
-        "expectancy_r": -0.08329619235762699,
-        "avg_win_ticks": 107.41106773547948,
-        "avg_loss_ticks": -62.17816300378644,
-        "total_pnl": -7367.016375624369,
-        "return_on_capital": -0.29468065502497476,
-        "daily_sharpe_ann": -2.181244185465197,
-        "max_drawdown": -0.3222376983631343,
+        "n_trades": 823,
+        "trades_per_day": 3.863849765258216,
+        "win_rate": 0.33292831105710813,
+        "profit_factor": 0.874699482407546,
+        "expectancy_ticks": -5.627848873484765,
+        "expectancy_r": -0.07977039815424937,
+        "avg_win_ticks": 107.199746003709,
+        "avg_loss_ticks": -61.938888939698046,
+        "total_pnl": -7191.890952738868,
+        "return_on_capital": -0.2876756381095547,
+        "daily_sharpe_ann": -2.132731199601425,
+        "max_drawdown": -0.3188160963761262,
         "max_consecutive_losses": 16,
         "exit_mix": {
-          "stop": 0.66,
-          "target": 0.315,
+          "stop": 0.659,
+          "target": 0.316,
           "eod": 0.026
         },
         "by_session": {
@@ -278,16 +278,16 @@
             "mean": -42.43
           },
           "london": {
-            "count": 305,
-            "mean": -11.24
+            "count": 306,
+            "mean": -10.98
           },
           "ny": {
             "count": 23,
             "mean": -8.28
           },
           "overlap": {
-            "count": 490,
-            "mean": -2.35
+            "count": 492,
+            "mean": -2.02
           }
         }
       }
@@ -299,27 +299,27 @@
         "direction": 1
       },
       "in_sample": {
-        "n_trades": 317,
-        "trades_per_day": 0.990625,
-        "win_rate": 0.17350157728706625,
-        "profit_factor": 1.3475194279229459,
-        "expectancy_ticks": 5.85612449033578,
-        "expectancy_r": 0.2910855412766189,
+        "n_trades": 319,
+        "trades_per_day": 0.9906832298136646,
+        "win_rate": 0.1724137931034483,
+        "profit_factor": 1.335393032568988,
+        "expectancy_ticks": 4.882699362086162,
+        "expectancy_r": 0.2828317502217099,
         "avg_win_ticks": 285.08936363636536,
-        "avg_loss_ticks": -52.76154021589183,
-        "total_pnl": 11435.42031889802,
-        "return_on_capital": 0.4574168127559208,
-        "daily_sharpe_ann": 1.3268565181955552,
+        "avg_loss_ticks": -53.4936890283887,
+        "total_pnl": 11136.609951967062,
+        "return_on_capital": 0.4454643980786825,
+        "daily_sharpe_ann": 1.2873935807310364,
         "max_drawdown": -0.1658372750268201,
         "max_consecutive_losses": 25,
         "exit_mix": {
-          "stop": 0.823,
-          "eod": 0.177
+          "stop": 0.824,
+          "eod": 0.176
         },
         "by_session": {
           "asia": {
-            "count": 317,
-            "mean": 5.86
+            "count": 319,
+            "mean": 4.88
           }
         }
       },
@@ -327,15 +327,15 @@
         "n_trades": 180,
         "trades_per_day": 0.8450704225352113,
         "win_rate": 0.12777777777777777,
-        "profit_factor": 0.9290456980943497,
-        "expectancy_ticks": -5.481217440106424,
-        "expectancy_r": -0.03670765541469226,
+        "profit_factor": 0.9309862837955011,
+        "expectancy_ticks": -4.6352638743927015,
+        "expectancy_r": -0.03714577197607419,
         "avg_win_ticks": 394.48265115489323,
-        "avg_loss_ticks": -64.07465041899174,
-        "total_pnl": -1213.3426685181864,
-        "return_on_capital": -0.048533706740727454,
-        "daily_sharpe_ann": -0.34200839447342396,
-        "max_drawdown": -0.1289033350612625,
+        "avg_loss_ticks": -63.10476735002058,
+        "total_pnl": -1177.6980243815224,
+        "return_on_capital": -0.0471079209752609,
+        "daily_sharpe_ann": -0.3320442900173583,
+        "max_drawdown": -0.11962834919744514,
         "max_consecutive_losses": 19,
         "exit_mix": {
           "stop": 0.872,
@@ -344,7 +344,7 @@
         "by_session": {
           "asia": {
             "count": 180,
-            "mean": -5.48
+            "mean": -4.64
           }
         }
       }
@@ -354,162 +354,162 @@
     {
       "strategy": "orb",
       "spread_ticks": 0.0,
-      "n_trades": 2348,
-      "expectancy_ticks": -0.6602186098009305,
-      "profit_factor": 0.9664580187544327,
-      "total_pnl": -4955.8051141602655
+      "n_trades": 2351,
+      "expectancy_ticks": -0.7057462860679905,
+      "profit_factor": 0.9643234526624747,
+      "total_pnl": -5282.853782360048
     },
     {
       "strategy": "orb",
       "spread_ticks": 1.0,
-      "n_trades": 2339,
-      "expectancy_ticks": -2.793760540088899,
-      "profit_factor": 0.9001676654540497,
-      "total_pnl": -15208.670217239587
+      "n_trades": 2342,
+      "expectancy_ticks": -2.838011155423226,
+      "profit_factor": 0.8981863728218168,
+      "total_pnl": -15544.71888543937
     },
     {
       "strategy": "orb",
       "spread_ticks": 1.5,
-      "n_trades": 2339,
-      "expectancy_ticks": -3.495133680885945,
-      "profit_factor": 0.8779204594495639,
-      "total_pnl": -18845.049653242168
+      "n_trades": 2342,
+      "expectancy_ticks": -3.5391263459972184,
+      "profit_factor": 0.8759879442628263,
+      "total_pnl": -19185.59832144195
     },
     {
       "strategy": "orb",
       "spread_ticks": 2.0,
-      "n_trades": 2330,
-      "expectancy_ticks": -4.156418444979608,
-      "profit_factor": 0.8534679167237444,
-      "total_pnl": -22870.21602460606
+      "n_trades": 2333,
+      "expectancy_ticks": -4.200373424575973,
+      "profit_factor": 0.8515852608272442,
+      "total_pnl": -23215.264692805846
     },
     {
       "strategy": "orb",
       "spread_ticks": 3.0,
-      "n_trades": 2312,
-      "expectancy_ticks": -5.659559526738486,
-      "profit_factor": 0.7999293910528763,
-      "total_pnl": -32014.68364320068
+      "n_trades": 2315,
+      "expectancy_ticks": -5.703204254234402,
+      "profit_factor": 0.7981633985610209,
+      "total_pnl": -32368.73231140046
     },
     {
       "strategy": "vwap_reversion",
       "spread_ticks": 0.0,
-      "n_trades": 2672,
-      "expectancy_ticks": -1.509447875495776,
-      "profit_factor": 0.9066635557497933,
-      "total_pnl": -12288.274243506427
+      "n_trades": 2678,
+      "expectancy_ticks": -1.5185414198970528,
+      "profit_factor": 0.9063771970124112,
+      "total_pnl": -12352.561261499617
     },
     {
       "strategy": "vwap_reversion",
       "spread_ticks": 1.0,
-      "n_trades": 2660,
-      "expectancy_ticks": -3.4462340898052815,
-      "profit_factor": 0.8302458791889991,
-      "total_pnl": -23196.580841639556
+      "n_trades": 2666,
+      "expectancy_ticks": -3.453260269332949,
+      "profit_factor": 0.8300482492481006,
+      "total_pnl": -23272.867859632748
     },
     {
       "strategy": "vwap_reversion",
       "spread_ticks": 1.5,
-      "n_trades": 2659,
-      "expectancy_ticks": -4.23653010996392,
-      "profit_factor": 0.7972624063576804,
-      "total_pnl": -28209.698659103866
+      "n_trades": 2665,
+      "expectancy_ticks": -4.242905351427264,
+      "profit_factor": 0.7970982419702235,
+      "total_pnl": -28291.98567709706
     },
     {
       "strategy": "vwap_reversion",
       "spread_ticks": 2.0,
-      "n_trades": 2655,
-      "expectancy_ticks": -4.975371203542006,
-      "profit_factor": 0.7691786955179708,
-      "total_pnl": -32587.12685734967
+      "n_trades": 2661,
+      "expectancy_ticks": -4.981217491380539,
+      "profit_factor": 0.7690375372786169,
+      "total_pnl": -32675.413875342852
     },
     {
       "strategy": "vwap_reversion",
       "spread_ticks": 3.0,
-      "n_trades": 2646,
-      "expectancy_ticks": -6.295115437896702,
-      "profit_factor": 0.7169818324907979,
-      "total_pnl": -41085.37463934561
+      "n_trades": 2652,
+      "expectancy_ticks": -6.300258162833432,
+      "profit_factor": 0.7168799326290901,
+      "total_pnl": -41185.66165733879
     },
     {
       "strategy": "momentum_burst",
       "spread_ticks": 0.0,
-      "n_trades": 1814,
-      "expectancy_ticks": -1.0329418790939005,
-      "profit_factor": 0.9504126109595141,
-      "total_pnl": -6561.265805799445
+      "n_trades": 1817,
+      "expectancy_ticks": -1.080896673843684,
+      "profit_factor": 0.9478271579853901,
+      "total_pnl": -6922.196556589997
     },
     {
       "strategy": "momentum_burst",
       "spread_ticks": 1.0,
+      "n_trades": 1812,
+      "expectancy_ticks": -2.4670044046754893,
+      "profit_factor": 0.890790919383544,
+      "total_pnl": -14949.404095342066
+    },
+    {
+      "strategy": "momentum_burst",
+      "spread_ticks": 1.5,
       "n_trades": 1809,
-      "expectancy_ticks": -2.419557376215781,
-      "profit_factor": 0.8932243761316283,
-      "total_pnl": -14576.473344551512
-    },
-    {
-      "strategy": "momentum_burst",
-      "spread_ticks": 1.5,
-      "n_trades": 1806,
-      "expectancy_ticks": -3.058191499992973,
-      "profit_factor": 0.867081101783615,
-      "total_pnl": -18408.240523286007
+      "expectancy_ticks": -3.105487306072387,
+      "profit_factor": 0.8647151419536842,
+      "total_pnl": -18787.17127407656
     },
     {
       "strategy": "momentum_burst",
       "spread_ticks": 2.0,
-      "n_trades": 1807,
-      "expectancy_ticks": -3.8825132314238218,
-      "profit_factor": 0.8389007084565668,
-      "total_pnl": -22709.40730089379
+      "n_trades": 1810,
+      "expectancy_ticks": -3.929245357392532,
+      "profit_factor": 0.83661617934353,
+      "total_pnl": -23094.338051684343
     },
     {
       "strategy": "momentum_burst",
       "spread_ticks": 3.0,
-      "n_trades": 1803,
-      "expectancy_ticks": -5.245383089436771,
-      "profit_factor": 0.7940400796690129,
-      "total_pnl": -29858.035935964457
+      "n_trades": 1806,
+      "expectancy_ticks": -5.291615945709932,
+      "profit_factor": 0.7918719204691026,
+      "total_pnl": -30254.966686755008
     },
     {
       "strategy": "session_drift",
       "spread_ticks": 0.0,
-      "n_trades": 498,
-      "expectancy_ticks": -10.072758336509729,
-      "profit_factor": 0.9311792566277013,
-      "total_pnl": -3177.2490747192974
+      "n_trades": 499,
+      "expectancy_ticks": -10.151474907692396,
+      "profit_factor": 0.9291926517487281,
+      "total_pnl": -3275.9537294326187
     },
     {
       "strategy": "session_drift",
       "spread_ticks": 1.0,
-      "n_trades": 498,
-      "expectancy_ticks": -11.150067573457784,
-      "profit_factor": 0.9069626275542158,
-      "total_pnl": -4384.2490747196025
+      "n_trades": 499,
+      "expectancy_ticks": -11.228629216309896,
+      "profit_factor": 0.90502854930147,
+      "total_pnl": -4484.953729432924
     },
     {
       "strategy": "session_drift",
       "spread_ticks": 1.5,
-      "n_trades": 498,
-      "expectancy_ticks": -11.688722191931118,
-      "profit_factor": 0.8952192658743561,
-      "total_pnl": -4987.749074718978
+      "n_trades": 499,
+      "expectancy_ticks": -11.76720637061795,
+      "profit_factor": 0.8933106427643708,
+      "total_pnl": -5089.453729432299
     },
     {
       "strategy": "session_drift",
       "spread_ticks": 2.0,
-      "n_trades": 498,
-      "expectancy_ticks": -12.227376810405449,
-      "profit_factor": 0.8837095256438099,
-      "total_pnl": -5591.249074719344
+      "n_trades": 499,
+      "expectancy_ticks": -12.305783524927001,
+      "profit_factor": 0.881825840768541,
+      "total_pnl": -5693.953729432666
     },
     {
       "strategy": "session_drift",
       "spread_ticks": 3.0,
-      "n_trades": 498,
-      "expectancy_ticks": -14.628802023368237,
-      "profit_factor": 0.8115876985018561,
-      "total_pnl": -9288.65072833516
+      "n_trades": 499,
+      "expectancy_ticks": -14.704400270529145,
+      "profit_factor": 0.8098676659314478,
+      "total_pnl": -9393.355383048482
     }
   ],
   "oos_survivors": []
