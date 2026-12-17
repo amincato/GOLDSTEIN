@@ -1,13 +1,13 @@
 # GOLDSTEIN — Intraday Scalping Validation
-_Generated 2026-12-16T16:21:23+00:00 · 5m bars · 535 days (136279 bars) · contract MGC · data: cache_
+_Generated 2026-12-17T11:57:43+00:00 · 5m bars · 536 days (136503 bars) · contract MGC · data: cache_
 
 ## Session profile (when the market pays)
 | Session | ann. vol | avg range (ticks) | avg volume |
 |---|---|---|---|
-| asia | 23.2% | 45.2 | 805 |
-| london | 20.4% | 41.7 | 833 |
+| asia | 23.2% | 45.2 | 804 |
+| london | 20.4% | 41.7 | 832 |
 | overlap | 29.8% | 64.6 | 1602 |
-| ny | 21.3% | 41.3 | 990 |
+| ny | 21.3% | 41.3 | 989 |
 | late | 21.5% | 36.2 | 410 |
 
 ## Walk-forward (params chosen in-sample, judged out-of-sample)
@@ -19,24 +19,24 @@ _Generated 2026-12-16T16:21:23+00:00 · 5m bars · 535 days (136279 bars) · con
 ### vwap_reversion
 - params: `{'z_entry': 1.8, 'stop_atr': 1.5, 'target_atr': 1.2}`
 - **IS**: 1728 trades · win 54% · PF 0.85 · expectancy -3.13 ticks (-0.07R) · PnL $-13277 · maxDD -56.4%
-- **OOS**: 966 trades · win 52% · PF 0.80 · expectancy -7.62 ticks (-0.10R) · PnL $-9090 · maxDD -39.6%
+- **OOS**: 970 trades · win 52% · PF 0.81 · expectancy -7.41 ticks (-0.10R) · PnL $-8736 · maxDD -39.6%
 
 ### momentum_burst
 - params: `{'range_trigger': 1.8, 'stop_atr': 1.0, 'target_atr': 2.0}`
 - **IS**: 1072 trades · win 36% · PF 0.95 · expectancy -1.39 ticks (-0.04R) · PnL $-4170 · maxDD -31.0%
-- **OOS**: 826 trades · win 33% · PF 0.87 · expectancy -5.81 ticks (-0.08R) · PnL $-7467 · maxDD -34.1%
+- **OOS**: 829 trades · win 33% · PF 0.87 · expectancy -5.94 ticks (-0.09R) · PnL $-7844 · maxDD -34.1%
 
 ### session_drift
 - params: `{'entry_hour': 0, 'direction': 1}`
 - **IS**: 319 trades · win 17% · PF 1.34 · expectancy 4.88 ticks (0.28R) · PnL $11137 · maxDD -16.6%
-- **OOS**: 180 trades · win 13% · PF 0.93 · expectancy -4.70 ticks (-0.04R) · PnL $-1248 · maxDD -12.0%
+- **OOS**: 181 trades · win 13% · PF 0.92 · expectancy -5.02 ticks (-0.05R) · PnL $-1372 · maxDD -12.0%
 
 ## Cost sensitivity (expectancy in ticks vs spread)
 | Strategy | 0.0 | 1.0 | 1.5 | 2.0 | 3.0 ticks |
 |---|---|---|---|---|---|
 | orb | -0.72 | -2.76 | -3.46 | -4.17 | -5.59 |
-| vwap_reversion | -1.60 | -3.57 | -4.36 | -5.07 | -6.39 |
-| momentum_burst | -1.57 | -2.95 | -3.59 | -4.31 | -5.54 |
+| vwap_reversion | -1.57 | -3.54 | -4.33 | -5.04 | -6.36 |
+| momentum_burst | -1.60 | -2.99 | -3.63 | -4.35 | -5.58 |
 | session_drift | -10.26 | -11.33 | -11.87 | -12.41 | -14.81 |
 
 ## Verdict

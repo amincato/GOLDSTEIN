@@ -97,3 +97,4 @@ date,data_mode,price,vol_forecast,hmm_regime,macro_regime,signal_score,direction
 2026-12-11,degraded,3753.4,0.2667,normal,neutral,-0.635,short,0.0,0.0
 2026-12-14,degraded,3680.8,0.2587,normal,hostile,-0.659,short,0.0,0.0
 2026-12-16,degraded,3643.1,0.2554,normal,neutral,-0.647,short,0.0,0.0
+2026-12-17,degraded,3698.5,0.2596,turbulent,neutral,-0.662,short,0.0,0.0
