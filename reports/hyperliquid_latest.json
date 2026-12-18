@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T11:57:44+00:00",
+  "generated_utc": "2026-12-18T11:39:50+00:00",
   "gold_perps_found": [
     {
       "dex": "",
@@ -11,32 +11,32 @@
     }
   ],
   "coin": "PAXG",
-  "perp_bars": 42404,
+  "perp_bars": 42688,
   "analysis": {
-    "overlap_bars": 27831,
+    "overlap_bars": 28091,
     "basis": {
-      "mean_bps": -79.37162775676401,
-      "std_bps": 46.73487250750412,
-      "current_bps": -101.90566292742176,
-      "current_z": -0.4821674685651385,
-      "p5_bps": -151.0914673951874,
-      "p95_bps": -11.684198158576354,
-      "ar1_phi": 0.9974442567396394,
-      "half_life_bars": 270.8648636204809
+      "mean_bps": -79.54917249879317,
+      "std_bps": 46.55670334349173,
+      "current_bps": -101.10618447461417,
+      "current_z": -0.46302702785407807,
+      "p5_bps": -151.02842054405596,
+      "p95_bps": -11.830135412955745,
+      "ar1_phi": 0.9974160904243089,
+      "half_life_bars": 267.90847717735477
     },
     "dislocations": {
-      "n_events": 8,
-      "p_converge_4h": 0.875,
-      "avg_convergence_4h_bps": 10.548830489212763
+      "n_events": 10,
+      "p_converge_4h": 0.7,
+      "avg_convergence_4h_bps": 7.834128150925656
     },
     "lead_lag": {
-      "-15min": -0.009,
-      "-10min": -0.004,
+      "-15min": -0.008,
+      "-10min": -0.005,
       "-5min": 0.057,
       "+0min": 0.928,
       "+5min": -0.007,
-      "+10min": -0.003,
-      "+15min": -0.012
+      "+10min": -0.004,
+      "+15min": -0.011
     },
     "weekend": {
       "n_weekends": 19,
@@ -45,11 +45,11 @@
       "note": ""
     },
     "funding": {
-      "current_hourly": 1.18241e-05,
-      "current_apr": 0.10357911599999998,
-      "mean_apr": 0.08329464374745633,
+      "current_hourly": 1.25e-05,
+      "current_apr": 0.10950000000000001,
+      "mean_apr": 0.0834054583074929,
       "p90_apr": 0.10950000000000001,
-      "cost_50x_per_day_pct_equity": 1.3333545000000002
+      "cost_50x_per_day_pct_equity": 1.384979
     },
     "taker_cost_50x_round_trip_pct_equity": 4.5
   }
