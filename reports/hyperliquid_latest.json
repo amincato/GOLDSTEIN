@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T13:00:51+00:00",
+  "generated_utc": "2026-12-23T12:43:57+00:00",
   "gold_perps_found": [
     {
       "dex": "",
@@ -11,27 +11,27 @@
     }
   ],
   "coin": "PAXG",
-  "perp_bars": 43857,
+  "perp_bars": 44141,
   "analysis": {
-    "overlap_bars": 28634,
+    "overlap_bars": 28894,
     "basis": {
-      "mean_bps": -80.00379711103575,
-      "std_bps": 46.23737063142965,
-      "current_bps": -103.44827586206806,
-      "current_z": -0.5070461064474118,
-      "p5_bps": -150.91129318665668,
-      "p95_bps": -11.915203599022599,
-      "ar1_phi": 0.9973730535504794,
-      "half_life_bars": 263.5136895503819
+      "mean_bps": -80.1050966317663,
+      "std_bps": 46.0441274901148,
+      "current_bps": -90.03504892788672,
+      "current_z": -0.21566164541291982,
+      "p5_bps": -150.863625778713,
+      "p95_bps": -11.939268816419101,
+      "ar1_phi": 0.9973583627852494,
+      "half_life_bars": 262.04629893469564
     },
     "dislocations": {
       "n_events": 14,
       "p_converge_4h": 0.7857142857142857,
-      "avg_convergence_4h_bps": 6.966185914669926
+      "avg_convergence_4h_bps": 7.222754691513075
     },
     "lead_lag": {
       "-15min": -0.008,
-      "-10min": -0.005,
+      "-10min": -0.006,
       "-5min": 0.057,
       "+0min": 0.927,
       "+5min": -0.008,
@@ -40,16 +40,16 @@
     },
     "weekend": {
       "n_weekends": 20,
-      "corr_perp_move_vs_monday_gap": 0.8010775665645765,
+      "corr_perp_move_vs_monday_gap": 0.8010775665645764,
       "avg_abs_weekend_move_bps": 30.01948877350946,
       "note": ""
     },
     "funding": {
-      "current_hourly": -2.15617e-05,
-      "current_apr": -0.188880492,
-      "mean_apr": 0.08306119437876108,
+      "current_hourly": 1.25e-05,
+      "current_apr": 0.10950000000000001,
+      "mean_apr": 0.08284234908898945,
       "p90_apr": 0.10950000000000001,
-      "cost_50x_per_day_pct_equity": 0.22775000000000004
+      "cost_50x_per_day_pct_equity": 0.4857080000000001
     },
     "taker_cost_50x_round_trip_pct_equity": 4.5
   }
