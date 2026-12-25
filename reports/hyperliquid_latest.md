@@ -1,13 +1,13 @@
 # GOLDSTEIN — Hyperliquid Gold Perp vs Reference
-_Generated 2026-12-24T12:50:43+00:00 · coin: PAXG_
+_Generated 2026-12-25T12:41:01+00:00 · coin: PAXG_
 
 ## Basis (perp vs reference, market-open hours)
-- Current: **-106.6 bps (z = -0.58)** · mean -80.2 · σ 45.9 · 90% range [-150.8, -12.0]
-- Mean reversion: AR(1) φ=0.997 → half-life ≈ 1306 min
+- Current: **-106.4 bps (z = -0.57)** · mean -80.2 · σ 45.9 · 90% range [-150.8, -12.0]
+- Mean reversion: AR(1) φ=0.997 → half-life ≈ 1305 min
 - Dislocations |z|>2: 15 events · P(convergence in 4h) = 80% · avg convergence +7.4 bps
 
 ## Lead-lag (corr of perp return vs reference return shifted)
-`{"-15min": -0.008, "-10min": -0.005, "-5min": 0.057, "+0min": 0.927, "+5min": -0.008, "+10min": -0.003, "+15min": -0.01}`
+`{"-15min": -0.009, "-10min": -0.005, "-5min": 0.057, "+0min": 0.927, "+5min": -0.008, "+10min": -0.003, "+15min": -0.011}`
 (positive at +5min ⇒ the perp LEADS the reference by ~one bar)
 
 ## Weekend behaviour
@@ -15,7 +15,7 @@ _Generated 2026-12-24T12:50:43+00:00 · coin: PAXG_
 
 ## Funding
 - Current +11.0% APR (mean +8.3%, p90 +11.0%)
-- **Cost of holding 50x: ~1.5% of equity per day in funding alone**
+- **Cost of holding 50x: ~1.4% of equity per day in funding alone**
 - Taker fees at 50x: 4.5% of equity per round trip
 
 ---
