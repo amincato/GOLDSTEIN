@@ -1,31 +1,31 @@
 # GOLDSTEIN — Intraday Seasonality Mining
-_60m bars · 857 days · data: cache · 500 bootstrap draws_
+_60m bars · 862 days · data: cache · 500 bootstrap draws_
 
 ## Hour-of-day effects (UTC)
 | Hour | n | mean (bps) | ann. if held | t-stat | hit rate |
 |---|---|---|---|---|---|
-| 15 | 705 | -3.45 | -8.7% | -2.28 | 50% |
-| 20 | 694 | +2.18 | +5.5% | +2.15 | 52% |
-| 23 | 696 | +2.53 | +6.4% | +2.00 | 53% |
-| 05 | 701 | -2.07 | -5.2% | -1.78 | 51% |
-| 11 | 712 | +1.65 | +4.1% | +1.65 | 54% |
-| 06 | 706 | +1.54 | +3.9% | +1.56 | 53% |
-| 04 | 696 | +0.93 | +2.4% | +1.44 | 48% |
-| 02 | 695 | -1.57 | -3.9% | -1.43 | 48% |
+| 15 | 710 | -3.46 | -8.7% | -2.30 | 50% |
+| 20 | 698 | +2.10 | +5.3% | +2.08 | 52% |
+| 23 | 700 | +2.55 | +6.4% | +2.03 | 53% |
+| 05 | 704 | -2.05 | -5.2% | -1.77 | 51% |
+| 11 | 715 | +1.63 | +4.1% | +1.64 | 54% |
+| 06 | 709 | +1.51 | +3.8% | +1.53 | 53% |
+| 07 | 700 | +1.49 | +3.8% | +1.42 | 50% |
+| 02 | 699 | -1.54 | -3.9% | -1.41 | 48% |
 
 ## Day-of-week (daily totals)
 | Day | n | mean (bps) | t-stat | hit rate |
 |---|---|---|---|---|
-| Mon | 143 | +12.6 | +1.18 | 55% |
-| Tue | 145 | +5.1 | +0.44 | 54% |
-| Wed | 143 | +16.3 | +1.35 | 53% |
-| Thu | 143 | +2.6 | +0.20 | 50% |
-| Fri | 143 | +1.5 | +0.11 | 55% |
+| Mon | 144 | +11.5 | +1.08 | 54% |
+| Tue | 146 | +4.7 | +0.40 | 53% |
+| Wed | 144 | +16.5 | +1.37 | 53% |
+| Thu | 144 | +2.8 | +0.22 | 51% |
+| Fri | 143 | +1.2 | +0.09 | 55% |
 
 ## Reality check (multiple-testing control)
-- Best hour: **15 UTC** (t = -2.28)
-- Familywise |t| threshold at 5%: 3.02
-- Reality-check p-value for the best pattern: **0.432**
+- Best hour: **15 UTC** (t = -2.30)
+- Familywise |t| threshold at 5%: 3.34
+- Reality-check p-value for the best pattern: **0.380**
 - **No hour-of-day pattern survives multiple-testing control.** Apparent seasonality in the raw table is consistent with chance.
 
 ---
