@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T12:41:01+00:00",
+  "generated_utc": "2026-12-28T14:54:08+00:00",
   "gold_perps_found": [
     {
       "dex": "",
@@ -11,45 +11,45 @@
     }
   ],
   "coin": "PAXG",
-  "perp_bars": 44717,
+  "perp_bars": 45607,
   "analysis": {
-    "overlap_bars": 29110,
+    "overlap_bars": 29299,
     "basis": {
-      "mean_bps": -80.24580661481554,
-      "std_bps": 45.90573811472531,
-      "current_bps": -106.41533862767783,
-      "current_z": -0.5700710431332291,
-      "p5_bps": -150.82687981738295,
-      "p95_bps": -12.046154757672653,
-      "ar1_phi": 0.9973469164666752,
-      "half_life_bars": 260.9142441462034
+      "mean_bps": -80.34686273387028,
+      "std_bps": 45.77719226193014,
+      "current_bps": -92.79595581090705,
+      "current_z": -0.2719496863373567,
+      "p5_bps": -150.80069376110706,
+      "p95_bps": -12.116712659348106,
+      "ar1_phi": 0.997324182314803,
+      "half_life_bars": 258.6945300926925
     },
     "dislocations": {
       "n_events": 15,
       "p_converge_4h": 0.8,
-      "avg_convergence_4h_bps": 7.378247261612847
+      "avg_convergence_4h_bps": 6.973217033998596
     },
     "lead_lag": {
-      "-15min": -0.009,
+      "-15min": -0.008,
       "-10min": -0.005,
-      "-5min": 0.057,
+      "-5min": 0.058,
       "+0min": 0.927,
-      "+5min": -0.008,
+      "+5min": -0.007,
       "+10min": -0.003,
-      "+15min": -0.011
+      "+15min": -0.01
     },
     "weekend": {
       "n_weekends": 20,
-      "corr_perp_move_vs_monday_gap": 0.8010775665645765,
+      "corr_perp_move_vs_monday_gap": 0.8010775665645764,
       "avg_abs_weekend_move_bps": 30.01948877350946,
       "note": ""
     },
     "funding": {
-      "current_hourly": 1.25e-05,
-      "current_apr": 0.10950000000000001,
-      "mean_apr": 0.08313731286736216,
+      "current_hourly": 4.8752e-06,
+      "current_apr": 0.042706752,
+      "mean_apr": 0.08348889183219513,
       "p90_apr": 0.10950000000000001,
-      "cost_50x_per_day_pct_equity": 1.4474640000000003
+      "cost_50x_per_day_pct_equity": 1.2092664999999998
     },
     "taker_cost_50x_round_trip_pct_equity": 4.5
   }
