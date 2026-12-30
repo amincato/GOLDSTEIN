@@ -1,70 +1,70 @@
 # GOLDSTEIN — Leveraged Gold Analysis
-_Generated 2026-12-29T14:01:15+00:00 · instrument: **COMEX gold futures (GC/MGC)** · capital: 10,000_
+_Generated 2026-12-30T13:13:56+00:00 · instrument: **COMEX gold futures (GC/MGC)** · capital: 10,000_
 
 > ℹ️ Gold data is real, but these auxiliary series fell back to synthetic: REAL10Y — the related macro components carry less weight of evidence.
 
 ## Market snapshot
-- Last price: **3,605.50** (2026-12-29)
-- 1m / 1y return: -1.6% / -17.0%
-- Drawdown from high: -32.2%
-- Drift estimate (shrunk): 11.7%/yr
+- Last price: **3,535.60** (2026-12-30)
+- 1m / 1y return: -2.5% / -19.4%
+- Drawdown from high: -33.5%
+- Drift estimate (shrunk): 11.3%/yr
 
 ## Volatility forecast (annualized)
 | EWMA | GARCH(1,1) | HAR-RV | **Blend** |
 |---|---|---|---|
-| 24.9% | 22.5% | 21.3% | **22.8%** |
+| 24.7% | 23.5% | 20.8% | **23.0%** |
 
-GARCH persistence 0.979, long-run vol 19.7%.
-Blend weights (rolling out-of-sample QLIKE): EWMA 0.31 / GARCH 0.36 / HAR 0.33.
-Bootstrap 5-95% band on the blend: 13.0% – 33.5%.
+GARCH persistence 0.988, long-run vol 18.0%.
+Blend weights (rolling out-of-sample QLIKE): EWMA 0.34 / GARCH 0.32 / HAR 0.34.
+Bootstrap 5-95% band on the blend: 12.7% – 33.5%.
 HAR runs on true 5m realized variance from 2025-01-02 (squared-return proxy, bias-adjusted, before that).
 
 ## Regime
 - Statistical (HMM): **normal** (typical duration ~5 days)
-- Macro: **hostile** (score -0.41; components: real_yield_trend -0.78, dollar_trend -0.62, risk_aversion +0.18)
+- Macro: **hostile** (score -0.47; components: real_yield_trend -0.79, dollar_trend -0.75, risk_aversion +0.14)
 
 ## Signal
-- Ensemble score: **-0.69** → **SHORT**
-- Components: mom_3m -0.86, mom_6m -0.76, mom_12m -0.96, trend_50_200 -1.00, mean_reversion +0.32, macro_regime -0.41, cross_asset -0.40
+- Ensemble score: **-0.70** → **SHORT**
+- Components: mom_3m -0.88, mom_6m -0.82, mom_12m -0.93, trend_50_200 -1.00, mean_reversion +0.47, macro_regime -0.47, cross_asset -0.38
 
 ## Cross-asset picture
-- Confirmation score: **-0.40** (components: silver_momentum -0.99, gold_silver_ratio -0.50, miners_leadership +0.66, dollar_headwind -0.75)
-- Gold/silver ratio z-score (1y): +1.94 (positive = gold rich vs silver)
-- Miners (GDX) 6m momentum vs gold: 11.8%
+- Confirmation score: **-0.38** (components: silver_momentum -0.99, gold_silver_ratio -0.50, miners_leadership +0.70, dollar_headwind -0.73)
+- Gold/silver ratio z-score (1y): +2.09 (positive = gold rich vs silver)
+- Miners (GDX) 6m momentum vs gold: 13.0%
 
 | Asset | corr 63d | corr 252d | beta vs gold |
 |---|---|---|---|
-| XAGUSD | +0.91 | +0.83 | +1.96 |
+| XAGUSD | +0.91 | +0.84 | +1.95 |
 | GDX | +0.82 | +0.80 | +1.42 |
-| DXY | -0.22 | -0.36 | -0.07 |
+| DXY | -0.23 | -0.37 | -0.07 |
 | SPX | +0.49 | +0.35 | +0.19 |
-| WTI | -0.36 | -0.18 | -0.36 |
+| WTI | -0.36 | -0.18 | -0.35 |
 | BTC | +0.15 | +0.20 | +0.32 |
 
 Gold returns vs lagged real-yield changes: lag 0d: -0.14, lag 1d: +0.03, lag 2d: -0.02, lag 5d: +0.03, lag 10d: -0.03
 
 ## Leverage recommendation
 ### → **0.00x SHORT**
-- Full Kelly: 1.42x — recommendation uses fractional Kelly ∧ vol-target ∧ drawdown governor ∧ conviction scaling
+- Full Kelly: 1.32x — recommendation uses fractional Kelly ∧ vol-target ∧ drawdown governor ∧ conviction scaling
 - Expected log growth at recommendation: 4.3%/yr
-- Binding caps: fractional_kelly=0.71, vol_target=0.66, instrument_max=20.00, global_max=3.00, drawdown_multiplier=0.00, signal_conviction=0.69
+- Binding caps: fractional_kelly=0.66, vol_target=0.65, instrument_max=20.00, global_max=3.00, drawdown_multiplier=0.00, signal_conviction=0.70
 
 ## Monte Carlo (2000 block-bootstrap paths, 252d, 0.01x)
 - Terminal wealth p5/p50/p95: 1.00x / 1.00x / 1.00x
-- P(loss) 23.8% · P(DD>25%) 0.0% · P(DD>50%) 0.0% · **P(ruin) 0.0%**
+- P(loss) 23.0% · P(DD>25%) 0.0% · P(DD>50%) 0.0% · **P(ruin) 0.0%**
 - Expected max drawdown: -0.2%
 
 ## Leverage sweep (empirical Kelly curve)
 | Lev | median growth/yr | P(loss) | P(DD>50%) | P(ruin) | E[maxDD] |
 |---|---|---|---|---|---|
-| 0.5x | 5.6% | 25.2% | 0.0% | 0.0% | -7.8% |
-| 1.0x | 10.5% | 26.5% | 0.0% | 0.0% | -15.1% |
-| 1.5x | 12.5% | 30.7% | 0.7% | 0.0% | -22.5% |
-| 2.0x | 13.4% | 34.4% | 4.3% | 0.0% | -29.3% |
-| 2.5x | 13.6% | 37.5% | 14.0% | 0.0% | -35.7% |
-| 3.0x | 12.8% | 39.6% | 25.7% | 0.0% | -41.5% |
-| 4.0x | 8.8% | 44.8% | 52.0% | 0.2% | -52.0% |
-| 5.0x | 1.5% | 49.3% | 73.8% | 0.8% | -60.8% |
+| 0.5x | 5.6% | 24.5% | 0.0% | 0.0% | -7.8% |
+| 1.0x | 10.2% | 26.6% | 0.0% | 0.0% | -15.2% |
+| 1.5x | 11.9% | 31.3% | 0.7% | 0.0% | -22.5% |
+| 2.0x | 12.8% | 34.5% | 4.4% | 0.0% | -29.4% |
+| 2.5x | 13.0% | 37.4% | 14.5% | 0.0% | -35.7% |
+| 3.0x | 12.2% | 39.8% | 25.4% | 0.0% | -41.6% |
+| 4.0x | 8.4% | 45.1% | 51.4% | 0.2% | -52.0% |
+| 5.0x | 1.0% | 49.4% | 73.7% | 0.9% | -60.8% |
 
 ## Stress tests (at recommended leverage, min 1x)
 - Survives all historical scenarios: **YES** · worst: `secular_bear_1980_99` (-61.9% equity)
@@ -99,12 +99,12 @@ Gold returns vs lagged real-yield changes: lag 0d: -0.14, lag 1d: +0.03, lag 2d:
 ## Strategy backtest (10y: vol-target × signal vs buy & hold)
 | Metric | Strategy | Buy & hold |
 |---|---|---|
-| cagr | 7.3% | 12.3% |
+| cagr | 7.2% | 12.1% |
 | ann_vol | 9.6% | 17.3% |
-| sharpe | 0.33 | 0.51 |
-| sortino | 0.39 | 0.65 |
-| max_drawdown | -26.4% | -33.9% |
-| calmar | 0.27 | 0.36 |
+| sharpe | 0.33 | 0.50 |
+| sortino | 0.38 | 0.64 |
+| max_drawdown | -28.5% | -33.9% |
+| calmar | 0.25 | 0.36 |
 
 ---
 _Research tooling, not investment advice. Leverage can lose more than the initial capital. All estimates are model outputs with material uncertainty._
