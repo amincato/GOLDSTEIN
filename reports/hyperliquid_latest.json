@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T13:31:32+00:00",
+  "generated_utc": "2027-01-01T14:00:12+00:00",
   "gold_perps_found": [
     {
       "dex": "",
@@ -11,27 +11,27 @@
     }
   ],
   "coin": "PAXG",
-  "perp_bars": 46455,
+  "perp_bars": 46749,
   "analysis": {
-    "overlap_bars": 30071,
+    "overlap_bars": 30166,
     "basis": {
-      "mean_bps": -80.41317261521291,
-      "std_bps": 45.219216384797654,
-      "current_bps": -83.61391694725052,
-      "current_z": -0.07078283499653167,
-      "p5_bps": -150.63354785249007,
-      "p95_bps": -12.368620987527335,
-      "ar1_phi": 0.9972352186476732,
-      "half_life_bars": 250.35923279454548
+      "mean_bps": -80.43292497941603,
+      "std_bps": 45.14984072639924,
+      "current_bps": -90.68825966093374,
+      "current_z": -0.22713999687536857,
+      "p5_bps": -150.62479041545757,
+      "p95_bps": -12.384149651023247,
+      "ar1_phi": 0.9972250319984595,
+      "half_life_bars": 249.43891394025187
     },
     "dislocations": {
-      "n_events": 19,
-      "p_converge_4h": 0.8421052631578947,
-      "avg_convergence_4h_bps": 6.544772280201858
+      "n_events": 20,
+      "p_converge_4h": 0.85,
+      "avg_convergence_4h_bps": 6.3603163137807
     },
     "lead_lag": {
       "-15min": -0.008,
-      "-10min": -0.005,
+      "-10min": -0.006,
       "-5min": 0.059,
       "+0min": 0.926,
       "+5min": -0.008,
@@ -40,16 +40,16 @@
     },
     "weekend": {
       "n_weekends": 20,
-      "corr_perp_move_vs_monday_gap": 0.8010775665645764,
+      "corr_perp_move_vs_monday_gap": 0.8010775665645765,
       "avg_abs_weekend_move_bps": 30.01948877350946,
       "note": ""
     },
     "funding": {
       "current_hourly": 1.25e-05,
       "current_apr": 0.10950000000000001,
-      "mean_apr": 0.08292408022728363,
+      "mean_apr": 0.08304141353765492,
       "p90_apr": 0.10950000000000001,
-      "cost_50x_per_day_pct_equity": 1.3550470000000001
+      "cost_50x_per_day_pct_equity": 1.4017880000000003
     },
     "taker_cost_50x_round_trip_pct_equity": 4.5
   }
