@@ -1,12 +1,12 @@
 # GOLDSTEIN — Backtest Validation Report
-_Generated 2026-12-26T13:32:43+00:00 · sample 2000-08-30 → 2026-12-24 (6606d) · instrument: futures · data: cache_
+_Generated 2027-01-02T13:58:29+00:00 · sample 2000-08-30 → 2026-12-31 (6610d) · instrument: futures · data: cache_
 
 ## Strategy comparison (full engine: costs, financing, liquidation)
 | Strategy | CAGR | Vol | Sharpe | PSR>0 | MaxDD | Calmar | Liq. |
 |---|---|---|---|---|---|---|---|
-| buy_hold_1x | 10.1% | 18.0% | 0.40 | 100% | -44.9% | 0.23 | 0 |
-| constant_2x | 14.9% | 36.0% | 0.46 | 100% | -74.2% | 0.20 | 0 |
-| constant_3x | 16.0% | 54.1% | 0.47 | 100% | -89.7% | 0.18 | 0 |
+| buy_hold_1x | 10.0% | 18.0% | 0.40 | 100% | -44.9% | 0.22 | 0 |
+| constant_2x | 14.8% | 36.0% | 0.45 | 100% | -74.2% | 0.20 | 0 |
+| constant_3x | 15.8% | 54.1% | 0.47 | 100% | -89.7% | 0.18 | 0 |
 | vol_target | 10.8% | 16.0% | 0.47 | 100% | -46.5% | 0.23 | 0 |
 | vol_target_x_signal | 5.4% | 9.8% | 0.18 | 100% | -34.5% | 0.16 | 0 |
 
@@ -38,7 +38,7 @@ _Generated 2026-12-26T13:32:43+00:00 · sample 2000-08-30 → 2026-12-24 (6606d)
 | 2023 | -7.5% | 13.5% | -1.54 | 0.71 | -11.1% | 0.56x |
 | 2024 | 19.6% | 27.5% | 1.20 | 1.40 | -7.9% | 0.78x |
 | 2025 | 46.5% | 64.4% | 2.62 | 2.30 | -5.4% | 0.67x |
-| 2026 | 7.2% | -16.3% | 0.32 | -0.60 | -11.7% | 0.31x |
+| 2026 | 7.8% | -17.2% | 0.38 | -0.64 | -11.7% | 0.31x |
 
 ## Parameter sensitivity (vol-target × signal)
 | target vol | vol window | Sharpe | CAGR | MaxDD |
@@ -46,7 +46,7 @@ _Generated 2026-12-26T13:32:43+00:00 · sample 2000-08-30 → 2026-12-24 (6606d)
 | 10% | 21d | 0.07 | 4.4% | -25.0% |
 | 10% | 33d | 0.07 | 4.3% | -23.8% |
 | 10% | 63d | 0.06 | 4.3% | -22.5% |
-| 15% | 21d | 0.18 | 5.4% | -36.1% |
+| 15% | 21d | 0.18 | 5.5% | -36.1% |
 | 15% | 33d | 0.18 | 5.4% | -34.5% |
 | 15% | 63d | 0.17 | 5.3% | -32.7% |
 | 20% | 21d | 0.23 | 6.4% | -45.8% |
@@ -55,7 +55,7 @@ _Generated 2026-12-26T13:32:43+00:00 · sample 2000-08-30 → 2026-12-24 (6606d)
 
 ## Multiple-testing honesty
 - Deflated Sharpe (adaptive, vs best-of-13-trials luck): **99%**
-- White reality check: best family member `constant_3x` excess 18.3%/yr vs B&H, p-value **0.002** (500 bootstraps)
+- White reality check: best family member `constant_3x` excess 18.2%/yr vs B&H, p-value **0.002** (500 bootstraps)
 - Financing in engine: fedfunds_path
 
 ## Verdict — 6/7 robustness checks passed
